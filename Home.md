@@ -2,6 +2,8 @@ Welcome to the twilio_sms_email_bridge wiki!
 
 This repo will cover the conversion of https://www.twilio.com/blog/build-sms-email-bridge-python-fastapi-twilio to step-by-step instructions.
 
+sign-up for and obtain sendgrid api key
+
 $ mkdir twilio-email-sms
 
 $ cd twilio-email-sms
@@ -61,5 +63,4 @@ GitHub: athul
 Twitter:  athulcajay
 
 https://github.com/athul/SMS-Email-Bridge
-
 
