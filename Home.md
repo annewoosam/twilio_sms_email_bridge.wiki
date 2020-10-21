@@ -54,5 +54,12 @@ Checking the proxy and the firewall
 ERR_CONNECTION_REFUSED
 
 
+ATHUL CYRIAC AJAY
+
+Email :  athul8720@gmail.com
+GitHub: athul
+Twitter:  athulcajay
+
+https://github.com/athul/SMS-Email-Bridge
 
 
